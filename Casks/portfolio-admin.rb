@@ -1,6 +1,6 @@
 cask "portfolio-admin" do
-  version "0.1.5"
-  sha256 "263114c704918780a181ec95e79e73cd1fb0df53e47040fb6b390e72feea020d"
+  version "0.1.6"
+  sha256 "6c41e569974d8207d6628666ec5b68179337c4cd02768d620dea6970203bcd59"
 
   url "https://github.com/723poil/homebrew-tap/releases/download/admin-v#{version}/Portfolio-Admin-#{version}-arm64.dmg"
   name "Portfolio Admin"
