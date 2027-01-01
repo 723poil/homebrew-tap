@@ -1,6 +1,6 @@
 cask "forma" do
-  version "0.14.7"
-  sha256 "01d5484cc6c02c7c679e5ac879a6ab3cb551fb8cdd17c73dd12c9494dc38d98e"
+  version "0.14.8"
+  sha256 "16588795351e0dda4c47161d2ab65fa02fa5f2c542265dc1556fbea5ac2a4c64"
 
   url "https://github.com/723poil/homebrew-tap/releases/download/forma-v#{version}/Forma-#{version}-arm64.dmg"
   name "Forma"
